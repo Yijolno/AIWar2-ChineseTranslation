@@ -1,0 +1,145 @@
+# AIWarExternalDeepProcessingCode: 新增代码层译文覆盖层，格式同 tools/ilpatch/manual_zh.<asm>.tsv（en\tzh，换行/制表符用 \\n\\t）
+ (cost 	 （费用 
+ (idle steps 	（闲置阶段数：
+ (intensity 	（强度 
+ (threshold 	 (阈值 
+ after active hacks.	 在主动黑客攻击之后。
+ after clearing SetWaiting orders	 在清除SetWaiting命令之后
+ at 	 在 
+ because friendly-to-hostile ratio worse than 	，我方与敌方的战力比低于 
+ because target faction 	 因为目标派系 
+ because the average distance to it is greater than to  	 由于与该单位的平均距离大于其他单位的距离，  
+ because the outgoing wormhole is blocked by a hostile shield	 因为正在离开的虫洞被一个敌对护盾阻挡了。
+ contributions:	 贡献：
+ daemons to 	 个守护程序已调往
+ difficulty	 难度
+ due to cumulative difficulty 	 由于累积的难度 
+ due to local ai/infestation strength balance already in overrun status (	 由于当地的AI/感染强度平衡已经处于失控状态(
+ friendly=	 友方=
+ from 	 来自 
+ has been hired by 	 已被某方雇佣 
+ is mined out and starts burning\n	 已开采殆尽，开始燃烧。\n
+ is present there	 存在于那里
+ now.	 现在。
+ on 	，地点：
+ orichalcum	 单位奥利哈钢
+ potential target planets	 潜在的目标星球
+ requires 	 需要 
+ targets:	 目标：
+ to 	 至 
+ to be called.	 待调用
+ type 	 类型 
+ was lost while the planet burned; ravaging it now\n	 的钻机在星球燃烧期间被摧毁，该星球随即遭到毁坏。\n
+%, idle +	%，闲置加成 +
+) has relatively high difficulty 	) 难度相对较高 
+) so I won't	）所以我不
+, also queued SetWaiting command to avoid BlunderBot syndrome	同时，通过排队SetWaiting命令来避免BlunderBot综合症
+, path length is 	路径长度为 
+: The ships will go through the splice and attack you.	这些飞船将进行拼接，然后攻击你。
+: waveIncoming=	: 进攻波次到来=
+</color> wave 	</color> 进攻波次 
+<color=#{0}>{1}</color> are invading{2}!	<color=#{0}>{1}</color> 正在入侵{2}!
+>Human Resistance Fighters</color> arriving to reinforce 	>人类抵抗战士</color> 正在抵达以进行加固 
+>Human Resistance Fighters</color> warping out	>人类抵抗战士</color> 正在变形中
+>Risk Analyzers</color>: 	>风险分析仪</color>: 
+A Spire Relic has spawned somewhere in the galaxy.	一个尖塔遗迹在银河系中的某个地方出现了。
+Actual number of threat units to retreat:	需要撤退的威胁单位实际数量：
+Actual number of threat units to work with:	需要处理的威胁单位数量：
+Actual result! WriteTargetableSystemListToCommand called with 	实际结果！调用了WriteTargetableSystemListToCommand 
+Actual threat strength to work with:	对工作的实际威胁强度：
+An 	一个 
+An unknown number of 	数量不详 
+Anxious Inquiry: where can I run?	焦虑的询问：我该往哪里跑？
+Astro Train Station spawning on  	星际列车站即将出现，所在星球：
+Astro Train has arrived at the depot on 	星际列车已抵达列车库，所在星球：
+Astro Train has arrived at the depot somewhere in the galaxy	太空列车已经抵达银河系的某个仓库。
+At least 	至少 
+Chromatic Horror</color> already reappeared on 	彩色恐惧</color> 已重新出现在 
+Chromatic Horror</color> already reappeared somewhere in the galaxy	彩色恐惧</color> 这些数据已经重新出现在银河系的某个地方。
+Chromatic Horror</color> destroyed on 	多彩恐惧</color>已被摧毁，地点：
+Chthonoses: spawned 	冥界生物：已生成 
+Dark Spire Vengeance Strike</color> under way	黑暗尖塔复仇打击。</color> 进行中
+Devourer Golem</color> destroyed on 	吞噬者魔像</color>已被摧毁，地点：
+Devourer</color> respawning on 	吞噬者</color>正在重生，地点：
+Devourer</color> respawning somewhere in the galaxy	吞噬者</color> 在银河系的其他地方重新出现
+Dyson: gave 	戴森：向 
+Dyson</color> has destroyed  	戴森</color> 已摧毁  
+Dyson</color> has finished mining  	戴森</color>已完成开采，地点：
+Dyson</color> has finished mining a chrysalis on  	戴森</color> 已在  
+Dyson</color> has finished mining an asteroid on  	戴森</color>已采完一颗小行星，所在星球：
+Intrigued Query: Which parties can I crash? I'll travel across up to 	好奇的查询：我可以撞毁哪些派对？我将前往最多 
+Macrophage</color> are no longer berserk.	巨噬体</color> 已经不再处于狂暴状态
+Macrophage</color> have Enraged!	巨噬体</color> 激怒了！
+Macrophage</color> have gone berserk due to the expansion of the Tamed Macrophage, reducing their metal costs by 75%!	巨噬体</color> 由于被驯服的巨噬体的扩张，这支军队的金属成本减少了。 75%!
+Macrophage</color> have gone berserk due to their dwindling Telium population, reducing their metal costs by 75%!	巨噬体</color> 由于泰利姆人口的减少，它们已经变得狂暴，这降低了它们的金属成本。 75%!
+Macrophage</color> have infested one of their Telium on 	巨噬体</color>的一座特利姆已受感染，所在星球：
+Macrophage</color> have lost access to Debris, and can no longer produce Spire Infested Harvesters.	巨噬体</color> 它们已经无法访问碎片资源，也无法再生产受尖塔侵扰的采集器了。
+Malware</color> breach at 	恶意程序</color>已打开突破口，地点：
+Necromancer</color> with <color=#ff0000>	死灵法师</color> 与 <color=#ff0000>
+Net AI Progress from <color=#	AI 进度净变化，来源：<color=#
+No Lamassu is available for 	没有可供以下对象使用的拉玛苏：
+OK	确定
+Override: AI King under attack, threat units converge	强制干预：AI国王受到攻击，威胁单位正在集结。
+Planet 	星球 
+STOP! The Dyson is an entirely different playstyle than the Human Empire. You must relearn your skills and change your expectations.\n\nREAD! There's a lot of how-to-play and advice in the Intel, Tips and Journal tabs in the left hand menu.\n\nThere are some strategy tips in the Dyson Overview journal.\n\nENJOY! As this is a whole new game experience, think of yourself as not being in AI War 2 anymore.	停止！戴森的玩法与人类帝国完全不同。你必须重新学习你的技能，并改变你的期望。\n\n阅读吧！左侧菜单中的“情报”、“提示”和“日志”选项卡中有很多关于如何游戏的指导和建议。\n\n在戴森概览日志中有一些策略提示。\n\n尽情享受吧！因为这完全是一个全新的游戏体验，请认为自己并不在AI战争中。 2 不再
+Target Faction Index:	目标派系指数：
+Templar</color> are launching an assault wave against the 	圣殿骑士</color>正发动一波攻势，目标：
+Templar</color> are launching an assault wave against their enemies with <color=#ff0000>	圣殿骑士势力</color> 正在向敌人发起进攻波次。 <color=#ff0000>
+The Dark Spire has detected a surge in Fallen Spire energy, and is performing a Vengeance Strike as a result	黑暗尖塔检测到堕落尖塔的能量激增，因此正在执行复仇打击行动。
+The drill on 	位于 
+Triggering a small Reaper attack after the first planet was ravaged\n	首颗星球遭到毁坏，引发了一次小规模收割者袭击。\n
+Warden fleet heading toward 	守望者舰队正前往
+You, or one of your allies, have claimed a Planet before the AI was even truly aware of you. Needless to say, that's the only freebie you'll get.	在你和你的盟友中，有人甚至在AI还不知道你的存在时就已经占领了某颗星球。不用说，那将是你们唯一能获得的免费资源。
+Your eminence, the forces of the One True Zenith welcome your arrival. Your leadership of our military is the final thing necessary to allow us to subdue this galaxy to our rule.\n\nThe economic and logistical aspects of our forces will automatically provide reinforcements to you; they are managed by low-caste servants. It would be dishonorable for someone of your military prowess to sully their appendages with such things directly.\n\nShould you choose to control the economy, you can do so through the Fleets Menu. There are more detailed instructions in the Journals.\n\nThe Dark Zenith will appear 2 seconds into the game.	我们的至高无上的天顶力量欢迎你的到来。你对我们军队的领导能力，是让我们能够统治整个星系的最后一步。\n\n我们的部队在经济和后勤方面会自动为你提供增援力量；这些事务由低种姓的仆人负责处理。以你的军事能力，不应该让这样的人因为这类事情而玷污自己的名声。\n\n如果你选择控制经济，可以通过舰队菜单来实现。详细的说明可以在日志中找到。\n\n黑暗天顶将会出现 2 游戏开始仅几秒。
+Zenith Trader</color> destroyed on 	天顶商人</color>已被摧毁，地点：
+Zenith Trader</color> respawning on 	天顶商人</color>正在重生，地点：
+Zenith Trader</color> respawning somewhere in the galaxy	天顶商人</color> 在银河系的其他地方重新出现
+\n\t***I would transfer to a Hunter Fleet, but I'm targeting a non-human faction (	\n\t***我会转移到猎手舰队，但我瞄准的是非人类势力 (
+\n\t***I've been waiting long enough so I would transfer to a Hunter Fleet, but I can't find a friendly one	\n\t***我已经等待了足够长的时间，所以我想转移到猎手舰队，但我找不到一个友好的猎手舰队。
+\n\t***I've been waiting long enough so transferring to the Hunter Fleet	\n\t***我已经等待了足够长的时间，因此将转移到猎手舰队。
+\tHunting a Ravager at 	\t正在追猎劫掠者，地点：
+\tJoining the attack on the Lunar Invasion at 	\t加入对月球入侵部队的攻击，地点：
+\tPropogate No (enemies present): 	\t不向该星球扩展：有敌军驻守。
+\tPropogate No (hostile controlling faction): 	\t不向该星球扩展：由敌对派系控制。
+aborting retreat because no eligible planet found (this should not happen unless it's a one-planet galaxy)	因为未找到符合条件的星球而中断撤退（除非是在单星球的星系中，否则不应该发生这种情况）
+aborting retreat because no units to command	因为没有单位可以指挥，所以停止撤退。
+adding attack-target 	增加攻击目标 
+alliedStrengthOnNeighbor : 	邻国的力量： 
+an overridingly-high-priority planet (i.e. with enemy king-unit) was available, and we passed the 80% random roll, and there are no other targets that are much more tempting, so ignore other planets	发现最高优先级的星球（有敌方核心单位），已通过 80% 概率判定，且没有明显更有价值的目标，因此忽略其他星球
+an overridingly-high-priority planet (i.e. with enemy king-unit) was available, but either we did not pass the 80% random roll or there are other tempting targets, so considering all possible targets (may still pick the king unit one)	发现最高优先级的星球（有敌方核心单位），但未通过 80% 概率判定，或另有值得攻击的目标。因此将比较所有目标，仍有可能选择敌方核心单位所在的星球
+command queued	指挥队列中
+command queued:	命令排队中：
+command.RelatedPoints == null in GameCommand_BuildArmadaStructure	在 GameCommand_PlaceSelfBuildingUnit 中，command.RelatedPoints == null。
+command.RelatedPoints == null in GameCommand_BuildMine	GameCommand_BuildMine中的command.RelatedPoints == null
+command.RelatedPoints == null in GameCommand_BuildNecropolis	GameCommand_BuildNecropolis中的command.RelatedPoints == null。
+command.RelatedPoints == null in GameCommand_BuildStarbase	GameCommand_BuildStarbase中的RelatedPoints == null
+command.RelatedPoints == null in GameCommand_BuildStronghole	GameCommand_BuildStronghole中的command.RelatedPoints == null。
+command.RelatedPoints.Count != 1 in GameCommand_BuildArmadaStructure	command.RelatedPoints.Count != 1 在GameCommand_BuildArmadaStructure中
+command.RelatedPoints.Count != 1 in GameCommand_BuildMine	command.RelatedPoints.Count != 1 在GameCommand_BuildMine中
+command.RelatedPoints.Count != 1 in GameCommand_BuildNecropolis	command.RelatedPoints.Count != 1 在GameCommand_BuildNecropolis中建立了立足点
+command.RelatedPoints.Count != 1 in GameCommand_BuildStarbase	command.RelatedPoints.Count != 1 在GameCommand_BuildStarbase中
+command.RelatedPoints.Count != 1 in GameCommand_BuildStronghold	command.RelatedPoints.Count != 1 在GameCommand_BuildStronghold中建立了立足点
+found 	找到 
+friendlyStrength = totalStrengthOfMyGroup + myStrengthOnNeighbor + alliedStrengthOnNeighbor : 	友方强度 = 我方小组的总强度 + 邻国我的强度 + 邻国友方的强度 
+guards hunker!	警卫待命！
+hostileStrength : 	敌对强度： 
+leader	领导者
+leaders	领导者
+myStrengthOnNeighbor : 	我的邻国力量： 
+new best candidate: 	新的最佳候选者: 
+no	否
+no potential target planets found	未找到潜在的目标星球
+not choosing 	未选择 
+not trying to flood-search through 	搜索路线时跳过
+path from 	路线起点：
+path.Count:	路径数量：
+picked 	已选择。 
+picking a target	选择目标
+refusing to attack 	拒绝攻击 
+relaxing friendly-to-hostile ratio requirement	放松友好与敌对的比例要求
+retreating to 	撤退到 
+s since a player paid AIP for a planet)	 秒前有玩家为星球付出了 AIP）
+since first planet (	自第一个星球诞生以来
+threshold = friendlyStrength * friendlyStrengthMultiplier : 	阈值 = 友军强度 * 友军强度倍率：
+totalStrengthOfMyGroup : 	我的团队总强度： 
+yes	是

@@ -1,0 +1,1308 @@
+# AIWarExternalCode: 新增代码层译文覆盖层，格式同 tools/ilpatch/manual_zh.<asm>.tsv（en\tzh，换行/制表符用 \\n\\t）
+     Loaded 	     已装载 
+   <color=#aaaaaa>(Overriding: 	   （<color=#aaaaaa>覆盖： 
+   <color=#c79462>(Orig: 	   <color=#c79462>（原值：
+  AI Progress	  AI进度
+  Centering on planet: 	  以星球为中心： 
+  Destroying: 	正在摧毁：
+  Remember you can also use 	  请记住，您也可以使用 
+  Scouting is done automatically when 	  当 
+  There may be 	  可能有 
+  There may be an 	  可能存在一个 
+  • Browse and understand your 	• 浏览并了解你的
+  • See your full 	  • 查看完整内容 
+  • The planet 	  • 这颗星球 
+  • Track 	  • 音轨 
+ (1st Ziggurat)	 (1最后一个阶梯神塔）
+ (2nd Ziggurat)	 (2下一个阶梯神塔）
+ (3rd Ziggurat)	 (3第三个阶梯神塔）
+ (AI allied 	 (AI盟友 
+ (Adversaries won't build a Nexus without one)	 （没有这种装置，敌人无法建造枢纽）
+ (Cost = 	 （成本 = 
+ (OOR)	（超出射程）
+ (TSSes) or 	（TSS）或
+ (ZMCs) give a very large amount of 	 （ZMCs）提供了非常大量的 
+ (ZPGs) give a very large amount of 	 （ZPGs）提供了非常大量的 
+ (as listed below).	 （如下所列）。
+ (cap 	（上限 
+ (combat mode: Adversaries fight instead of building a Nexus)	 （战斗模式：对手进行战斗，而不是建造枢纽）
+ (dist 	 （距离 
+ (experience 	 （经验 
+ (floor 	 （下限 
+ (held until 60s after the Duru arrives)	 (保留至) 60在杜鲁到达之后
+ (in 	 （在 
+ (lurking strength 	 （潜伏战力 
+ (needs 2)	 （需要 2）
+ (no new protocol is picked at 3)\n	 （第 3 级时不选取新协议）\n
+ (null)	 （空值）
+ (spending now)	 （正在花费）
+ (there were 	 （曾有 
+ (warden fleet override path)	 （守望者的替代路径）
+ (without Momentum 	 （无动量时 
+ + Momentum 	 + 动量 
+ / Factual Weight: 	 / 实际重量： 
+ / Internal Weight: 	 / 内部权重： 
+ / Received: 	 接收： 
+ </color> are flooding <color=#	 </color>正涌向<color=#
+ Because: 	 原因： 
+ Bookmarks: 	 书签： 
+ Breach: 	 突破： 
+ Budget is 	 预算为 
+ Cannot Be Used By Multiple Factions	 不能被多个派系使用
+ Cannot Be Used With 	 不能与以下物品一起使用： 
+ Cannot Be Used With Other Players Present	 在有其他玩家在场时不能使用
+ Cannot Be Used Without Other Players	 无法在没有其他玩家的情况下使用
+ Cordomite on 	 科多米特完成 
+ DPS, 	 伤害输出， 
+ Debug Mode 	 调试模式 
+ Difficulty Changed From 	 难度已变更 
+ Dire Rangers	 恐怖游骑兵
+ Dyson Sphere</color> on 	戴森球</color>位于
+ Epistyle	 启示录
+ Experience 	 经验 
+ F6 starts.	 F6启动
+ Hack canceled!	 黑客操作取消！
+ Hacking Points	 入侵点数
+ Jormugandr.\n	 个约尔穆甘德。\n
+ LRP</color>: 	 长期规划</color>：
+ Locus is 	 位置是 
+ Malware-infused ship	 感染了恶意程序的飞船
+ Malware-infused ships	 含有恶意程序的船只
+ Metal	 金属
+ Migrant	 名移民
+ Migrants	 名移民
+ More Vassals	 更多附庸
+ Next unit 	 下一个单位 
+ No lurk planet. 	 无潜伏星球 
+ No target planet. 	 没有目标星球 
+ Orichalcum to a nearby sphere (or your HQ).	 奥利哈钢正在靠近的球体（或您的总部）处。
+ Power Level 	 力量等级 
+ Rangers	 游侠
+ Requires 	 需要 
+ Running; F6 stops.	 正在运行；F6停止。
+ Science	 科研点数
+ Status 	 状态 
+ Strongholds can produce 	 要塞可以产出 
+ Strongholds can produce large quantities of 	 要塞可以生产大量资源 
+ Strongholds can produce smaller quantities of both 	 据点可以生产较少数量的这两种物品 
+ Sub-Context took ms: 	 子上下文耗时毫秒： 
+ TrainsNeededBeforeFiring <	 发射所需列车数 <
+ Units	 单位
+ Wormhole	 个虫洞
+ You have 	 你在本星球的单位数已超过警戒阈值 
+ You have units from 	 你在本星球的单位来自 
+ adjacent to your planets, so the AI 	，因此 AI 暂时
+ against planets 	 与星球相对 
+ against the AI.	 对抗AI。
+ allegiance 	 阵营关系 
+ allows your Empire to improve their available technology.\n	 这允许你的帝国改进现有的技术。\n
+ also unlocks:	后还可解锁：
+ and budget 	 以及预算 
+ and distance to hostile from best 	；两者距敌方领土的跳数（最佳目标与此处）：
+ and is actively boring a new wormhole to 	 并且正在积极挖掘新的虫洞 
+ and required str for next exo: 	 以及下一个外骨骼所需的力量： 
+ and will next move in 	 接下来将移动至 
+ are good early game targets.	 是早期游戏中的重要目标。
+ are now locked in battle.	 现在已锁定在战斗中。
+ at any necropolis. The flagship of that necropolis will then be able to build 	。此后，该都市的旗舰可以在任意死灵船坞建造
+ at any necropolis. This will allow the flagship for that necropolis to acquire 	。此后，消灭符合条件的敌人时，该都市的旗舰可获得
+ at cost 	 以成本计算 
+ at its highest mark	 达到了最高限度
+ at the moment.	 目前
+ available, 	 可用， 
+ because controlled by side hostile to me	，该星球由敌对派系控制
+ because danger lower than current best target: 	，该处危险程度低于当前最佳目标。危险值：
+ because is closer than 	，该处距敌方控制的星球不足 
+ because it does not have a WardenSecretNinjaHideout and also has no enemies, so it's not a suitable place to camp 	 由于这里没有“守护者秘密藏身处”，也没有敌人，所以这里不适合驻扎。 
+ because it is not owned by my parent faction index 	，该星球不属于我的上级派系，派系编号：
+ because this is the second-try sweep and there IS hostile strength actually on planet	 因为这是第二次扫荡，而且这个星球上确实存在敌对势力。
+ because too much danger: 	 因为危险太大： 
+ before the one being recorded now.	 在现在被记录之前。
+ beyond our ability to repair. Command transfered to 	 超出了我们的修复能力。指挥权已转移给 
+ beyond our ability to repair. Command transfered to recovered 	，损伤已超出我们的维修能力。指挥权已移交给获救的
+ breaches	 突破
+ budget 	 预算 
+ builds Warships to defend your Empire.\n	 建造战舰来保卫你的帝国。\n
+ builds structures to support your Empire.\n	 建造建筑以支持你的帝国\n
+ by hacking it. A Temen can build some defenses, but they are primarily valuable as an economic boost for Pilgrims. Pilgrims generate more resources the more unique player-owned Temen they visit on their way to a Ziggurat.	 通过黑客手段可以破坏这些设备。泰门可以建造一些防御设施，但它们主要作为Pilgrims的经济推动手段而具有价值。Pilgrims在前往阶梯神塔的途中，访问的泰门越多，就能获得更多的资源。
+ call	 次召援
+ calls	 次召援
+ candidates, 	 候选人， 
+ cannot be used with other players present, but at the moment there are 	无法在其他玩家在场时使用。当前还有 
+ cannot grant a ship line to a flagship with 	无法再向旗舰提供舰船生产线。每支舰队最多可有 
+ command stations get a lot more, 	 指挥站获得更多资源， 
+ damage dealt hit ships.	 点伤害。
+ damage taken was on shields.	 点伤害。
+ danger check mode 	 危险检查模式 
+ dealt against 	 点实际伤害，标称伤害为 
+ decloaked on planet 	 在星球上隐藏起来 
+ destroyed, 	 被摧毁， 
+ due to the death of 	 由于 
+ duplicated, 	 被复制， 
+ early that you have multiple ships in. Later, investing in 	，选择多种现役舰船都能受益的项目。到了后期，升级
+ ends the war. This one is on 	即可结束战争。目标所在星球：
+ energy to 	 能量不足 
+ energy</color> that is currently being provided to 	 能量</color> 目前正被派遣到 
+ fallen spire cities. 	 堕落尖塔城市 
+ fireteam id 	 战斗小队 ID 
+ flagships have	 旗舰拥有
+ fleet(s) removed from this hotkey.	 该快捷键对应的舰队已被移除。
+ fleets on this planet, and this unit is Outnumbered at 	 支舰队。舰队数达到 
+ fleets.	 支时，该单位就会判定自己寡不敌众。
+ foes.\n	 敌人\n
+ gave 	 给予 
+ get fewer, etc.	 获得更少等等。
+ granted themselves the achievement '	授予了自己以下成就：
+ grants 	 提供 
+ hacking points to 	 用于入侵点数 
+ has a mission. 	 有任务在身。 
+ has requested that every computer in this game log details of their 'external data' to the ExternalDataExports subfolder in the PlayerData folder on each machine.	 要求游戏中的每台计算机都将他们的“外部数据”详细记录到PlayerData文件夹下的ExternalDataExports子文件夹中。
+ has requested that every computer in this game log details of their setup to the DataTableExports subfolder in the PlayerData folder on each machine.	 系统要求游戏中的每台计算机都将其设置详情记录到PlayerData文件夹下的DataTableExports子文件夹中。
+ has wiped out all their past achievements, locally at least, so that they can get them again.	 这支军队已经摧毁了所有当地的过去成就，以便重新获得这些成就。
+ have no fleets available to be called. Their commander wants to know what you're trying to pull.	目前没有可供召援的舰队。他们的指挥官想知道你究竟在打什么主意。
+ have slain 	 已击杀 
+ hold fire mode for ship(s).	 舰船的持续射击模式
+ hops though.\n	 跳。\n
+ hops to hostile-owned planet	 跳
+ idx 	 索引 
+ index 	 索引 
+ initialized 	 已初始化 
+ instead of planet being viewed.</color>  	，与当前查看的星球不符。</color>  
+ is currently Annoyed at you, and will turn aggressive in {0} seconds.	目前对你不满，将在 {0} 秒后发动攻击。
+ is currently Antagonized by the AI, and is relentlessly hunting you down. You must defeat its Antagonizer located on 	受到 AI 挑衅装置的影响，正在持续追击你。摧毁位于 
+ is disallowed 	 不被允许
+ is going to crash into 	 即将坠毁 
+ is has bubble forcefields that won't be able to project their protective fields for another 	的气泡力场距离恢复防护还有 
+ is now crippled on 	 现在已受损 
+ is now crippled, but has nowhere to which to bail out	 现在已经受损，但无处可逃
+ is now giving 	 正在给予 
+ is now providing 	 正在提供服务 
+ is ready to trade on 	已准备好交易，地点：
+ is vulnerable to 	的星球容易遭遇
+ killed on planet 	 在星球上阵亡 
+ lost</color>).	 已损失</color>).
+ lurk planet: 	 潜伏星球： 
+ means destroying the 	 意味着摧毁 
+ metal per second to 	 每秒金属的量 
+ metal per second to to 	 每秒金属量来交换 
+ metal per second</color> that is currently being sent to 	 每秒金属的影响</color> 目前正被送往 
+ metal to 	 金属至 
+ min each	 分钟
+ min)	 分钟)
+ more experience	 获得更多经验
+ more experience to level up	 更多的经验值用于升级
+ more experience to level up.	 更多经验值才能升级。
+ more loader exception(s) suppressed)	 更多的“loader”异常被抑制了。
+ more type	 更多类型
+ needed).  Typically upgrade your city to get more.	 需要升级城市以获得更多资源。
+ needs to be handled. Capturing it will reduce AIP every hour. Or you can prevent the AI from generating AIP with it by destroying the AI command station on the planet or the Risk Analyzer itself	。夺取分析仪可使 AIP 每小时下降。摧毁当地 AI 指挥站或分析仪本身，也能阻止 AI 借此提高 AIP。
+ next unit 	 下一个单位 
+ next unit (null) power level 	 下一个单位（空值）力量等级 
+ not valid for decimation.)	 个不在清除范围内。）
+ not valid for duplication.)	 不适用于复制操作
+ now.	 现在。
+ objects that were being held for safekeeping for another few seconds or minutes are now back in pools ready for immediate use.	 原本被妥善保管的这些物品，在几秒或几分钟内被重新放回池中，随时可以立即使用。
+ of the fleet's 	 属于舰队的 
+ of them have a base hull below scorch_min_base_hull, so they won't scorch.	 其中一些单位的舰体基础值低于scorch_min_base_hull，因此它们不会受到破坏。
+ of your transports are currently crippled and cannot be loaded.  Repair them first!	 你们的运输工具目前已经损坏，无法装载货物。请先修复它们！
+ on hand, so gifted that.	 已就位，天赋异禀。
+ on this planet)	 在这个星球上)
+ ongoing energy to 	 持续的能量供应 
+ orbit {0} deg/s;	 轨道 {0} 度/秒；
+ orichalcum 	 奥利哈钢 
+ orichalcum available for mining.	 奥利哈钢可用于采矿。
+ orichalcum left, and the planet will ravage in 	。距钻探引发星球破坏还有 
+ others.  	 名其他玩家。
+ outguard (	外卫（
+ pan {0},{1} %/s;	 平移 {0},{1} %/s;
+ per mark level)	 每个等级对应的星球)
+ percent charged.	 已充电百分比
+ percent of the way to fully warping in	 达到完全扭曲状态的百分比
+ planets being transformed by the 	 星球正在被转化 
+ planets, but you have 	 颗星球，当前拥有 
+ planets. 	 个星球。 
+ power level 	 力量等级 
+ previous battles are kept per fleet.  They aren't saved, so the history starts empty after a load or a reconnect.	 之前的战斗记录是按舰队保存的。这些记录不会被保存，所以每次加载或重新连接后，历史记录会重新开始。
+ produce a single powerful defensive ship that defends nearby planets. 	 制造一艘强大的防御舰船，用于保卫附近的星球。 
+ push {0}%/s;	 推动 {0}%/s;
+ ramp {0}s.	 斜坡 {0}s.
+ resource one	 派系资源
+ right after you complete this hack.  	 点，在入侵完成时立即生效。  
+ science	 科研点数
+ science, 	 科研点数 
+ scourge armory or spawner that was recently built on an explored planet. You should scout for it, since you can't see it yet.	 在已探索的星球上新建的灾祸军械库或生成器。你应该去侦察一下，因为目前还看不到它们。
+ scourge type id 	 天灾类型标识) 
+ second	 秒
+ second.	 秒。
+ seconds of combat.	 秒战斗时间。
+ seconds since this unit has been checked by the host!</color>	 秒前主机检查过该单位！</color>
+ seconds, and it can't move or fight until it's done.	 秒，在此期间无法移动或作战。
+ seconds, as outlined in their contract. Their commander wants to know what you're trying to pull.	 秒。他们的指挥官想知道你究竟在打什么主意。
+ selected ship(s) a test companion and removed it from 	 艘选中舰船添加测试僚机，同时移除了另一批舰船的测试僚机。移除数量：
+ selected ship(s) into multi-phase and returned 	 选定的船只已进入多阶段状态并返回 
+ ship	 艘舰船
+ ship lines. The flagship 	 条生产线，旗舰「
+ ship-seconds firing of 	 舰秒用于开火，在场时间共 
+ ships, 	 船只， 
+ ships:\n	 飞船：\n
+ so they can buy a 	 以便他们能够购买 
+ spared, 	 个幸存，
+ stored metal 	 储存的金属 
+ target faction 	 目标派系 
+ target planet: 	 目标星球： 
+ techs. Flagship upgrades are always shown.	 技术细节。旗舰的升级始终会显示出来。
+ that can be upgraded by a Builder	 可以由建造者进行升级
+ that is eligible to upgrade at an Armory	 该星球有资格在Armory中进行升级
+ the line dealt in all.	 点是该舰种对所有目标造成的总伤害。
+ the world, and they haven't told us they finished building it.	 这个世界，他们还没有告诉我们他们已经完成了建造。
+ then AIP will rise by 	 然后AIP将会上升 
+ there.	 那里。
+ tilt {0}%/s;	 倾斜 {0}%/s;
+ time	 次
+ time for next train: 	 下一列火车的到达时间： 
+ time, which is the maximum per unit.	 次，已达到单个单位的入侵次数上限。
+ times	 次
+ times as it was preparing to launch Pioneers.	 次攻击。
+ times, which is the maximum per unit.	 次，已达到单个单位的入侵次数上限。
+ to a Ziggurat once it has finished visiting Temen and deposits its resources.	 在参观完 泰门 并存放资源后，前往阶梯神塔。
+ to a value between 	 达到某个数值 
+ to be called.	 待调用
+ to convert metal to energy. You can also 	，将金属转化为能量。也可以
+ to create the Esangil there?  Once it gets to the selected location on 	建造埃桑吉尔吗？抵达
+ to enhance its power.	 以增强其力量。
+ to find them.	 找到它们。
+ to help fight your enemies.	 以帮助对抗你的敌人。
+ to normal matter.	 转化为普通物质
+ to own the hit test targets.	 拥有那些热门测试目标。
+ to render the Overlord 	。摧毁这些哨站后，霸主就会
+ to scout.	 进行侦察。
+ to toggle open and closed	 可展开或收起
+ to transform!	 进行改造！
+ to upgrade your techs is a powerful way to strengthen your fleets. It's often best to focus on one or two 	升级科技可以增强舰队实力。初期最好优先升级一两项
+ too many units on this planet, so this unit is alerted.	 个，因此该单位已进入警戒状态。
+ units were skipped because they were of 'never target' status.  	 由于这些单位处于“永不瞄准”状态，因此被跳过。  
+ unless this Nexus is destroyed.	 除非这个枢纽被摧毁。
+ unlock Dire Rangers; heavier, more powerful variants.	 解锁“恐怖游骑兵”；更重、更强大的变种。
+ until you tear down its defenses:	 直到你摧毁其防御工事：
+ upgrades can also be powerful. 	也能显著增强战力。
+ uses as 	 用作 
+ uses the resource 	 使用资源 
+ versions that can still be rescued; you can take only one, and it will depend on 	 种仍可救出的变体。你只能带走其中一种，具体取决于
+ wanted to gift 	 想要赠送 
+ wanted to give 	 想要给予 
+ wanted to grant themselves the achievement '	试图授予自己成就“
+ warriors are	 战士们
+ was crippled on 	 在 
+ waves generated in total.	 总共生成的进攻波次。
+ were skipped because they are not hostile to the invoking faction.  	 这些舰船被跳过，因为它们并不与调用方阵营敌对。  
+ when clicking the upgrade button.</color>	 再点击升级按钮即可。</color>
+ which is Capturable	 可以被捕获的资源
+ will ally against in 	 将在中结盟对抗 
+ will attack in 	发动攻击的倒计时：
+ will invade in 	发动入侵的倒计时：
+ will soon be Antagonized by an AI Antagonizer on 	即将受到 AI 挑衅装置的影响。装置所在星球：
+ will start their invasion in 	发动入侵的倒计时：
+ will succumb to the Fimbulwinter in 	 至少会遭遇一个虫洞，从而在 
+ will transform into a Vengeance Generator in 	 将转化为复仇发生器 
+ with strength 	 结合强度 
+ written to the debug log.	 已写入调试日志。
+!	已达建造上限。
+% (without Momentum 	%（无动量时 
+% built.	%建造完成。
+% of the column's total over enemy types	% 本列所有敌军类型合计值
+% of the fleet's total	% 舰队合计
+% of the line's damage	% 该舰种伤害
+% per Fracture, up to 	% × 裂隙数，上限为 
+%</color> more (<color=#ffdf72>	%</color>（连续命中 <color=#ffdf72>
+%</color> ramping damage for consecutive hits to the same target, up to <color=#ffdf72>+	%</color>：连续命中同一目标时逐次增加伤害，最高加成 <color=#ffdf72>+
+%</color> ramping damage on consecutive hits to the same target; max of <color=#ffdf72>+	%</color>：连续命中同一目标时逐次增加伤害，最高加成 <color=#ffdf72>+
+%disabled	%已禁用
+%hold-fire	%保持射击
+%idle	%空闲时间
+%shld / 	% 护盾 / 
+'!  This is a bug, please report it.	”匹配的单位类型数据。请报告此错误。
+', but no achievement with that name could be found.	”，但没有找到同名成就。
+'.  Savegames will go in this folder from now on.	从现在起，存档将保存在这个文件夹中。
+'s sockets strengthens your fleet and unlocks new capabilities.	的插槽中建造设施，可以增强舰队实力并解锁新能力。
+(fixed layout)	（固定布局）
+(in 	（在 
+)	 次）。
+) = effective AIP 	= 有效的AIP 
+) have been instantly completed.	各项任务已经立即完成。
+) units with strength 	拥有该强度的单位 
+), you must defeat it first	必须先击败它
++ metal cost); tap to resume:</color></size>	+ 金属成本）；点击以继续：</color></size>
++20 aip would +{0} str cap and +{1} str build/30sec\n	AIP 增加 20 点后，战力上限将提高 {0}，每 30 秒新增的战力将提高 {1}\n
++20 aip would cause: +{0} str to waves\n	AIP 增加 20 点后，每波战力将增加 {0}\n
+, Apkallu Durus: 	阿普卡卢·杜鲁斯： 
+, Apkallu Empire ramp tier 	阿普卡卢帝国升级等级 
+, Apkallu Momentum 	阿普卡卢动力 
+, Bodyguards 	，保镖 
+, Chthonic Kernels 	，冥界核心 
+, Chthonoses 	，冥界生物 
+, CumulativeWeightUpToAndIncludingThisItem = 	，计入本项后的累计权重为 
+, Fissure	裂缝
+, Kings 	，国王们 
+, Momentum 	，动量 
+, Nexus breaches completed 	枢纽突破已完成 
+, Nexus site: 	, 枢纽站点： 
+, Patrol ships 	，巡逻舰船 
+, Rifts 	，裂隙 
+, Viral Hosts 	, 病毒宿主 
+, Ziggurats: 	，阶梯神塔： 
+, and it will be destroyed in 	。开采目标将在 
+, and should only have been against a necromancer phylactery	。此行动只能以死灵法师的魂匣为目标。
+, and will convert back to it as a neutral entity if killed.	在被杀死后，它将以中立实体的形式恢复。
+, breach enemy metal x	，突破敌人的金属x
+, built at a 	，建于一个 
+, built since first breach 	自第一次突破以来已建造 
+, but only had 	但是只有 
+, but the gifting faction does not use metal and thus cannot gift it.	但赠送方不使用金属，因此无法赠送该物品。
+, but the recipient does not use metal and so cannot accept it.	但是接收者并未使用这些金属，因此无法接受它们。
+, but the recipient only had room for 	，但接收方只能再容纳 
+, carrier counts x	，携带计数x
+, carriers 	，载体 
+, ceiling 	，上限 
+, countdown ends 	倒计时结束 
+, details in the debug log)	，详见调试日志）。
+, executes in 	, 执行中 
+, executing now.	正在执行中。
+, gate reads 	门读取值 
+, has betrayed the AI	该单位背叛了AI
+, including	, 包括
+, invasion 	，入侵 
+, minor faction allied 	，次要的联盟派系 
+, next 	，升级所需 
+, next allowed at: 	，下一个允许的位置： 
+, occurrences 	, 事件 
+, overconfidence tier 	过度自信层级 
+, player allied 	，玩家盟友 
+, since they have no where else to go	因为他们没有其他可去的地方。
+, so that's all that was accepted.	，因此只接收了这部分金属。
+, success streak 	成功次数 
+, the planet where 	，位于该星球 
+, which 	，哪个 
+, which is controlled by 	，该路线由 
+, with the shield-bypassing shooter.	通过护盾绕过射击器。
+.	 氙。
+.  Build and hold a command station here until it has been fully gathered.	在这里建造并维持一个指挥站，直到资源完全收集完毕。
+.  Check its tooltip for invulnerabilities.	。可在目标的说明中查看它免疫哪些攻击。
+.  Repeat the search to go to the next in the list.	重复搜索以进入列表中的下一个目标。
+. (power 	（力量） 
+. Danger check mode 	危险检查模式 
+. Destroying Warp Gates on planets adjacent to yours allows you to 	在靠近你的星球上的跃迁门被摧毁后，你可以 
+. Fireteam Preferred Speed 	作战小队的优选速度 
+. Hack that structure to establish contact with 	破坏那座建筑以建立联系 
+. It is a critical early priority to upgrade your 	。初期应优先把
+. It will be destroyed due to lack of orichalcum in 	。由于缺少奥利哈钢，茧将在 
+. It will launch a wave in 	。距下一波进攻还有 
+. Taking them is very useful.	夺取它们非常有用。
+. The drill will periodically send Orichalcum Transports home; these can be attacked to steal the orichalcum.	. 训练会定期派遣奥利哈钢运输舰返回家中；这些运输车可以被攻击以窃取奥利哈钢。
+. The full Malware fleet is poised to invade, led by the dreadful Apostate. The connection will be complete in 	永久相连。叛徒率领的恶意软件舰队正准备全面入侵，距通道完全接通还有 
+. Then launching a CPA immediately.	然后立即发起CPA行动。
+. This hack grants ships to the closest Flagship.	 条。此次入侵会将舰船交给最近的旗舰。
+. This will trigger in 	. 这将触发在 
+. Unlocking something multiple times means you can build more 	。重复解锁可让每座死灵都市建造更多
+. Wave budget 	进攻波次预算 
+. When the AI can next send a wave, it can become 	。积攒的时间越长，
+. You have 	。距离装置启动还有 
+. You need to balance capturing planets to get those critical resources with raising 	，但也会推高
+. You will be opposed by the AI's powerful defensive 	。行动中，你还要应对 AI 强大的防守部队——
+...and 	...以及 
+: AIP 	：AI 进度 
+: Adversary waits for the Apkallu's first Duru	敌人正在等待阿普卡卢的第一次行动。
+: Your bubble forcefields won't be able to project their protective fields for another 	：你的气泡力场距离恢复防护还有 
+: hops to relic planet: 	：距圣物所在星球的跳数：
+: next Adversary 	：下一个对手 
+:\nPlanetFaction: 	:\n星球阵营： 
+; a powerful Reaper Moon will lead the force. Defeating the Reaper Moon will allow you to claim it to strengthen your defenses.	一支强大的收割者月船将带领部队行动。击败收割者月船后，你可以将其据为己有，以加强你的防御能力。
+; danger : 	; 危险： 
+; danger: 	; 危险： 
+; they will aid you against the AI.	他们将协助你对抗AI
+; they'll be disconnected and can try joining again.	它们将会断开连接，但可以再次尝试加入。
+</b> points from 	</b> 分，得分项：
+</color> hits). Switching targets starts over, as does <color=#ffdf72>	</color> 次可达上限）。切换目标，或连续 <color=#ffdf72>
+</color> mark <color=#adda44>	</color> 等级 <color=#adda44>
+</color> seconds without a hit. 	</color> 秒未命中，伤害加成都会重置。  
+</color> that the 	</color> 那个 
+</color> to 	</color> 至 
+</color> to mark level 	</color>提升至 Mk 
+</color>: Triggered exo wave of strength 	</color>：已触发河外进攻波次，战力为 
+</color><color=#3f6c9e> and click for every breach.</color></size>	</color><color=#3f6c9e> 对于每一个缺口，点击进入。</color></size>
+</color><color=#3f6c9e> and click for every upgrade.</color></size>	</color><color=#3f6c9e> 点击每个升级选项。</color></size>
+</color><color=#996f4c> to hide this hovertext</color></size>	</color><color=#996f4c> 可隐藏此说明。</color></size>
+</size> on 	</size>，地点：
+<b>All fleets</b>	<b>全部舰队</b>
+<b>By fleet</b>	<b>由舰队负责</b>
+<b>Expected mix (odds per draw)</b>	<b>预期的混合比例（每次抽取的概率）。</b>
+<b>Recent builds</b>	<b>近期建设</b>
+<color=#ff731e>ERROR!  HasBeenRemovedFromSim = true!</color>  	<color=#ff731e>错误！已从模拟环境中移除 = 是!</color>  
+<color=#ff731e>ERROR!  HasDoneOnDeathSinceLastClaimed = true!</color>  	<color=#ff731e>错误！对象上次被领取后已执行过死亡处理。</color>  
+<color=#ff731e>ERROR!  IHaveDiedSoPleaseDisregardAnyRequestForANewVisualObject = true!</color>  	<color=#ff731e>错误！对象已死亡，已设置忽略新建可视对象的请求。</color>  
+<color=#ff731e>ERROR!  InstancedRenderer is null!</color>  	<color=#ff731e>错误！实例渲染器为空。</color>  
+<color=#ff731e>ERROR!  Planet of this ship is 	<color=#ff731e>错误！这艘舰船所在的星球为 
+<color=#ff731e>ERROR!  The fleet membership for this ship does not actually contain it!</color>  	<color=#ff731e>错误！这艘舰的舰队成员列表中并没有包含这艘舰的信息！</color>  
+<color=#ff731e>ERROR!  ToBeRemovedAtEndOfThisFrame = true!</color>  	<color=#ff731e>错误！将在本帧结束时被移除！</color>  
+<color=#ff9e40>Ignore Unspent Points</color>	<color=#ff9e40>忽略未使用点数</color>
+<i>No matching mods</i>	<i>没有匹配的模组</i>
+<i>No matching settings</i>	<i>没有匹配的设置</i>
+<pos=350><color=#99aa99>Distance From Camera:</color> 	<pos=350><color=#99aa99>视角与拍摄对象的距离：</color> 
+<pos=350><color=#aaaaaa>Mesh Vertex Count:</color> 	<pos=350><color=#aaaaaa>网格顶点数量：</color> 
+<pos=40><color=#99aa99>Current LOD:</color> 	<pos=40><color=#99aa99>当前细节层级（LOD）：</color> 
+<pos=40><color=#c79462>Current Visual Scale Is Offset:</color> 	<pos=40><color=#c79462>当前视觉缩放存在偏移：</color> 
+<pos=40><color=#ff6767>It has been </color> 	<pos=40><color=#ff6767>已过去 </color> 
+<pos=40>LODDistancesFromVis Not Set For Some Reason!	<pos=40>由于某种原因，某些位置的LOD距离尚未设置！
+<pos=40>LODDistancesFromVis.Length != LODMeshesFromVis.Length!	<pos=40>细节层级的切换距离与模型数量不一致！
+<pos=40>LODMeshesFromVis Not Set For Some Reason!	<pos=40>由于某种原因，LOD网格未设置！
+<pos=5><color=#827971>MODULE</color><pos=210><color=#827971>COST</color><pos=280><color=#827971>REQ</color>	<pos=5><color=#827971>模块</color><pos=210><color=#827971>成本</color><pos=280><color=#827971>需求</color>
+<size=110%>Protocol: 	<size=110%>协议： 
+<size=80%><color=#3f6c9e>Hold </color><color=#4486d1>	<size=80%><color=#3f6c9e>按住 </color><color=#4486d1>
+<size=90%><color=#888888>Paused (	已<size=90%><color=#888888>暂停 (
+> FiresOnEveryTrain <	> 每列车经过时均触发 <
+> TrainsSpawned <	> 已生成的列车 <
+> TrainsToSendBeforeFiring <	> 发射前需派出的列车数 <
+??? we had key 	??? 我们有关键 
+A Chrysalis on 	正在开采茧，位置：
+A crippled structure can't be moved	一个受损的结构无法移动
+A new AI Orichalcum Transport will be dispatched in 	距下一艘AI奥利哈钢运输舰出发还有 
+A new Orichalcum Transport will be dispatched in 	距下一艘奥利哈钢运输舰出发还有 
+A planet next to an AI 	紧邻 AI 
+A player must own the structure to see the hack	玩家必须拥有该结构才能看到这一操作
+A player must own this planet	玩家必须拥有这颗星球。
+A temporary ceasefire is being enforced by a unit on 	有单位正在执行临时停火，所在星球：
+AI Budget Adjustment failed because AIBudgetItem is null	AI预算调整失败，因为AIBudgetItem为空。
+AI Budget Adjustment failed because budget items or AI type was null	AI 预算调整失败，可能是因为预算项或 AI 类型为空。
+AI Budget Adjustment failed because could not interpret the budget with name '	调整 AI 预算失败，无法识别预算名称“
+AI Budget Adjustment failed because there is no AI with index 	调整 AI 预算失败，找不到对应的 AI 编号：
+AI LRP is {0}	AI长期规划（LRP）是 {0}
+AI Progress Increased By 	AI进度增加 
+AI Progress Reduced By 	AI进度减少量 
+AI-allied	与AI结盟
+AIP Floor was hit!  Reduction will apply more later as AIP rises.  Current floor is: 	AIP 已降至下限。剩余减免会抵消今后的 AIP 增量。当前下限为 
+Absorbed	被吸收。
+After the first Ziggurat	建成第一座阶梯神塔后
+After the second Ziggurat	建成第二座阶梯神塔后
+After the third Ziggurat	建成第三座阶梯神塔后
+Against 	反对 
+Against other Factions	对抗其他派系
+Alkahest	万溶剂
+All Player And Capturable Fleets Now Have 	所有玩家舰队和可夺取舰队的攻击艇数量现为原来的 
+All Players Granted 	所有玩家获得权限 
+All Players Granted A Free Zenith Power Generator	所有玩家都将获得免费的天顶发电机。
+All Players Lost 	所有玩家已丢失 
+All available conversions in bag:\n	背包中所有可用的转换：\n
+All construction projects on planet 	星球上的所有建设项目 
+All enemy units of faction 	所有敌对势力的单位 
+All five lightning test Ohmu spawning for player 	正在生成全部五艘闪电测试型 Ohmu，所属玩家：
+All necromancer flagships are now unlocked!	所有死灵法师旗舰现在都已解锁！
+All outguard are now available for use!	所有外卫现在都可以使用了！
+All tech have now been upgraded!	所有技术都已经升级！
+All ten laser test Ohmu spawning for player 	正在生成全部十艘激光测试型 Ohmu，所属玩家：
+Allegiance: 	忠诚： 
+Already been hacked!	此信标已被入侵。
+Already mark 7	已达 7 级
+Also, there is a cost in permanently-lost Xenon of 	此外，联系外卫还会永久消耗一定数量的氙，所需数量：
+Alter AI failed because there is no AI with index 	无法修改 AI，找不到对应的 AI 编号：
+An Angry Puffin's Warhead fleet spawning for player 	愤怒的海鸠的弹头舰队为玩家生成 
+An Apkallu Flagship must hack the Fissure, and must be the closest flagship to that structure.	一艘阿普卡卢旗舰必须侵入裂隙，并且必须是距离该结构最近的旗舰。
+An Apkallu Flagship must hack the Nexus, and must be the closest flagship to that structure.	一艘阿普卡卢旗舰必须黑入枢纽，并且必须是距离该结构最近的旗舰。
+An Apsu Fissure is open on 	阿普苏裂隙已开启，所在星球：
+An Orichalcum Asteroid on 	在奥利哈钢小行星上 
+An Orichalcum Planetoid on 	一颗奥利哈钢行星体 
+Ancient Ziggurat spacing now counts {0} claimed Ziggurat(s).	古老的阶梯神塔间距现在具有意义 {0} 声称拥有阶梯神塔
+Ancient Ziggurat spacing uses the real claim count again.	古老的阶梯神塔间距再次使用真实的伤害计数。
+Another faction holds this structure	另一个派系拥有这座建筑。
+Apkallu Pilgrims	阿普卡卢朝圣者
+Apologies, but travel to the planet 	抱歉，但前往行星 
+Apostate defeated 	叛教者已在 
+Apsu Fissure	阿普苏裂隙
+Are you sure you want to send this Magur to the planet 	确定要派这艘 Magur 前往
+Armories	军械库
+Assign what each Epistyle builds	分配每个Epistyle所构建的内容
+At the moment 	当前情况 
+Attacking 	攻击 
+Author	作者
+Available from the beginning	开局即可使用
+Avd other	攻击其他
+Avoided	避免
+Avoids	避免
+Basic skeletons and wights are excellent tanks, since they are often raised in the midst of the enemy. Advanced wights will decay to basic wights over time, so upgrading the base form will always help. Tower defenses should not be neglected, to help defend against the Templar's counterstrikes.	基础骨架和尸魂是非常出色的坦克，因为它们通常位于敌人中间。高级尸魂会随着时间逐渐退化为基础形态，因此升级基础形态总是有帮助的。不应忽视塔楼防御设施，以抵御圣殿骑士的反击。
+Battle Recent	近期战斗
+Battlestation fleet/hackers	战斗站舰队/入侵
+Boost Next CPA	提升下一个CPA
+Brain Death Halted (factions can think again)	脑死亡已停止（各派系可以再次思考）
+Brain Death Started (no factions can think anymore)	脑死亡开始（所有派系都无法思考）
+Brownout Recovery	恢复供电
+Budget against 	预算分配情况 
+Budget against unknown faction? Probably an old save game, this is fine. 	针对未知势力的预算？这可能是一个旧的存档游戏，没关系。 
+Bug in AcquireEssenceByDestructionOnPlanet: null planet	AcquireEssenceByDestructionOnPlanet函数存在错误：空星球。
+Bug in AcquireHackingByDestructionOnPlanet: null planet	AcquireHackingByDestructionOnPlanet函数存在错误：空星球。
+Bug in AcquireScienceAndHackingByDestructionOnPlanet: null planet	AcquireScienceAndHackingByDestructionOnPlanet中的错误：星球为空
+Bug in AcquireScienceByDestructionOnPlanet: null planet	在“AcquireScienceByDestructionOnPlanet”中存在错误：没有目标星球
+Bug in ArmadaUnclaimedStarbase: null entity	大舰队系统出现错误：未认领的星舰为null实体。
+Bug in BreachMalwareNexus: null entity	BreachMalwareNexus出现错误：无实体
+Bug in CaptureAmplifier: null entity	捕获放大器中的错误：null实体
+Bug in ClaimSocketIncreaser: null entity	ClaimSocketIncreaser出现错误：null实体
+Bug in ClaimTemen: null entity	ClaimTemen中存在错误：空实体
+Bug in CorruptZiggurat: null planet	CorruptZiggurat中存在错误：空星球
+Bug in CuendillarAsteroid: null entity	Cuendillar小行星出现错误：无实体
+Bug in CuendillarPlanetoid: null entity	CuendillarPlanetoid中的错误：无实体
+Bug in DestroyConstructor: null entity	DestroyConstructor出现错误：无实体
+Bug in DestroyMalwareNexus: null entity	DestroyMalwareNexus中的错误：无实体
+Bug in DestroyPhasicGenerator: null entity	DestroyPhasicGenerator出现错误：无实体
+Bug in DysonUnusedSockets: null planet	戴森未使用的插座出现错误：无星球
+Bug in HackRift: null entity	HackRift中的错误：空实体
+Bug in LamassuUnusedSockets: null entity	拉玛苏未使用的插座出现错误：null实体
+Bug in MalwareFissure: null entity	MalwareFissure中的漏洞：无实体
+Bug in ReaperChrsyalis: null entity	ReaperChrsyalis中存在错误：空实体
+Bug in UnusedSockets: null entity	未使用插座中的错误：无实体
+Bug in UnusedSockets: null planet	未使用插座中的错误：无星球
+Bug in ship granter: null entity	飞船生成器出现错误：空实体
+Build Spire City On 	建造尖塔城市，地点：
+Builders on 	建造者 
+Building Drones	建造无人机
+Building the Nebular Disruptor will turn 	建成星云干扰器后，将有 
+By fleet	由舰队负责
+By planet	按星球
+By unit type	按单位类型分类
+CC kinds	类别
+Campaign	战役
+Can only be used on ZA Territory	只能用于ZA领地。
+Can only hack a vassal	只能攻击附庸
+Can't push the ZA out of their Homeworld	无法将ZA从他们的母星中推出。
+Can't rebuild yet on 	暂时无法重建，所在星球：
+Cannot be upgraded	无法升级
+Capturing planets gives you more 	占领星球能获得更多
+Capturing this structure lets ALL of your command stations build 	夺取这座设施后，你的所有指挥站都能建造
+Cheat: Explore Entire Map.	作弊功能：探索整个地图。
+Cheat: Watch Entire Map.	作弊功能：查看整个地图。
+Chelonium	谐振晶
+Citadel fleet/hackers	城堡舰队/入侵
+Cities	城市
+City-fed fleet/hackers	由城市供给的舰队/入侵
+Civil war bonus: +	内战加成：+
+Claim this Battlestation, found on 	申请这个Battlestation，发现于 
+Claim this Fleet, found on 	认领这艘在 
+Claiming	认领
+Claiming 	认领 
+Claiming a Ziggurat has unlocked 	占领阶梯神塔后已解锁：
+Click here to switch to the planet view for 	点击切换至星球视图，目标：
+Click here to view the energy production and consumption for 	点击查看能量产出与消耗，所属阵营：
+Click here to view the hacking history for 	点击查看入侵记录，所属阵营：
+Click here to view the tech unlock history for 	点击查看科技解锁记录，所属阵营：
+Cloaked fleet. 	隐藏的舰队 
+Cmd Stations	指挥站
+Command Station For Planet	星球指挥站
+Community	社区
+Completed	完成
+Completing this removes: 	完成此功能将移除： 
+Conceded The Game	游戏已结束
+Conduit	导管
+Confusion	混乱
+Construction source died prior to construction start -- cannot build this 	建造源在建造开始前已死亡——无法建造此
+Constructor	建造者
+Control	控制
+Controls fewer than 	控制的船只数量少于 
+Convergence state at game second 	融合状态，游戏时间（秒）：
+Could not any faction beyond the current one to switch to.  There probably is only one human faction in this campaign.	除了当前这个阵营之外，没有其他阵营能够切换过来。在这个战役中，可能只有一个人类阵营。
+Could not find hack event on entity to cancel!	未能找到要取消的黑客事件！
+Could not find hack on entity to cancel!	未能找到可以取消的实体入侵点！
+Could not find the local player account.	未能找到本地玩家账户。
+Could not find the matching GameEntityTypeData for '	找不到与“
+Could ship of which to cancel hack!	可以取消某艘船的航行！
+Count	数量
+Coverted a planet to be Nomadic.	将一个星球转变为游牧状态。
+Create the Esangil on 	建造埃桑吉尔，地点：
+Current miners: 	当前矿工： 
+Current probes: 	当前探测器： 
+Custom Unattached Fleet Leaders	自定义未连接的舰队领袖
+DECIMATION: 90% of most non-leader, non-guardpost, non-contained/transported units in the galaxy have been destroyed by a command from 	大规模清除：星系中大部分单位类别被摧毁了 90%，领袖、防御哨站及被收容或运输的单位除外。命令来自 
+DUPLICATION: Most non-leader, non-guardpost, non-contained/transported units in the galaxy have been duplicated by a command from 	复制命令已生效。星系中大多数普通单位都已复制，领袖、防御哨站及收容或运输中的单位除外。命令来自 
+DZ Warships	黑暗天顶战舰
+Daemon block	魔灵阻挡
+Dark Zenith Tech Tree	黑暗天顶科技树
+Dark Zenith Warships	黑暗天顶战舰
+Dark Zenith and allied ships	黑暗天顶和盟军舰船。
+Dealt to us	对我方造成的伤害
+Debuff s	减益效果
+Debug: Time till assault launches: 	调试：攻击发起前的剩余时间： 
+Debug: exo strength : 	调试：exo强度： 
+Debug: syncing with CPA\n	调试：正在与CPA同步\n
+Debug: syncing with wormhole invasion\n	调试：与虫洞入侵同步\n
+Decrease damage from 	受到
+Decrease damage from UNKNOWN FACTION. Is bug\n	来自未知派系的伤害降低。这是一个错误。\n
+Defense	防御
+Defensive 	防御 
+Denied 	被拒绝 
+Depot: 	仓库： 
+Destroyed {0} dire guard post(s).	被摧毁 {0} 危险的岗哨已经摧毁。
+Destroying planet 	摧毁星球 
+Destroying the 	摧毁 
+Detailed fireteam data is only available on the host.	详细的作战小队数据仅在主机端可查看。
+Details of 	名录详情：
+Difficulty	难度
+Difficulty: 	难度： 
+Dlc Used	使用的扩展内容
+Dmg	伤害
+Drawn	已绘制
+Dump of 	倾倒 
+Durability	耐用性
+During placement: Could not find any eligible spot to place this: 	找不到可用的放置位置。待放置单位：
+Dyson Income	戴森收益
+EMPTY QUARANTINE: 	空空如也的隔离区： 
+ERR:	错误
+Each	每个
+Each 	每个 
+Each Starbase is a critical outpost: it can improve your fleet, produce defensive Rangers, and anchor supply lines. Starbases seeded on the map give you access to powerful new ship types, and are also cheaper to upgrade.	每个星际基地都是重要的前哨站：它可以提升你的舰队实力，生产防御型角色，并固定补给线。在地图上部署的星际基地可以让你获得更强大的新型飞船，同时升级成本也更低。
+Edit Planet	编辑星球
+Eight height test Ohmu spawning for player 	正在生成八艘高度测试型 Ohmu，所属玩家：
+Either/or with: 	二选一选项： 
+Elderlings are a critical source of resources; they are the primary source of 	长者能提供重要资源，其中最主要的是
+Enb other	攻击其他
+Enemy ships	敌舰
+Enemy type	敌人类型
+Energy	能量
+Entire Galaxy Explored	已探索的整个星系
+Entire Galaxy Now Watched	整个银河系已被监视
+Enu	为了
+Error at debug stage 	调试阶段出现错误 
+Error checking this transform (debug code 	无法检查转化条件（错误代码 
+Escorting 	护卫 
+Escorting nothing at the moment. 	目前没有目标需要护送。 
+Escorting the 	护送 
+Essence	精华
+Evasive Maneuvers:	规避策略
+Evolved	进化
+Exception in rift hack GetCanHackForThisItem	检查裂隙入侵条件时出错。
+Expansion	扩展包：
+Experience	经验
+Faction Pips	派系点数
+Faction Rims	派系边缘
+Faction Rings	派系戒指
+Failed Hacks	失败的操作
+Fallen Spire	堕落尖塔
+Fallen Spire Relic spawned for player 	已生成堕落尖塔圣物，所属玩家：
+Fallen Spire data isnt' set up, sorry!	堕落尖塔的数据尚未设置好，抱歉！
+Fallen Spire isn't on, sorry!	堕落尖塔目前处于关闭状态，抱歉！
+Fast Blast Logging Disabled	快速爆破日志记录已禁用。
+Fighting the Templar is the primary way you will get 	与圣殿骑士交战是以下资源的主要来源：
+Fimbulwinter	丰年之冬
+Fire\n	开火\n
+Firing	射击
+Fissure	裂缝
+Flagships	旗舰
+Fleet Concentration	舰队集中
+Fleets sidebar	舰队侧边栏
+Flipped The Table.  Here's Your Fake Victory	打破了规则。这就是你们的虚假胜利。
+Flowers	花朵
+Forced full MP Resync	强制全MP同步
+Forcing Path A To Hang (load a save or quit to menu while stalled to test the abort path)	在停滞状态下，强制路径A加载（加载存档或退出到菜单，以测试中止路径）。
+Forcing SimExecution To Hang (sim will appear permanently stuck)	强制执行模拟，导致模拟程序永久卡住。
+Forcing soft sync of all squads to clients (no world rebuild)	强制将所有小队的同步操作发送到客户端（无需重建世界）。
+Forcing sync to all clients; this will cause a performance hitch	强制同步所有客户端，这可能会导致性能问题。
+Fortresses	要塞
+Found no AI faction on 	未发现 AI 派系，所在星球：
+Found no ApkalluCompanionTest entity.	未找到阿普卡卢伴侣实体。
+Found no MultiPhase state of matter.	没有发现物质的多相状态。
+Free Threat	自由威胁
+From planet owner	远离星球所有者
+Fully healed all shields, hulls, and cloaking points of all ships of 	已完全恢复以下派系所有舰船的护盾、舰体和隐形点数：
+Galxy: {0}%	星系：{0}%
+Game Time	游戏时间
+Gathering strength near 	正在以下地点附近集结兵力： 
+Gave 	已为 
+Give a <color=#e8ff50>	给予 <color=#e8ff50>
+Grab bag of new ships spawning for every human player.	每个人类玩家都会获得新的飞船。
+Grab bag of new ships spawning for player 	正在生成一批随机舰船，所属玩家：
+Grants the 	可召唤外卫「 
+Greater Kalu	更大的卡鲁
+Guaranteed on victory: 	胜利时必定获得 
+HELD	已暂停
+HP healed	生命值恢复
+HP lifestolen	吸取的生命值
+Hacker is at too low mark level; this can only be hacked by a flagship at mark level 	执行此次入侵的旗舰等级不足，至少需要 Mk 
+Hacker typedata is null	执行入侵的单位缺少类型数据。
+Hacking Generators	入侵发生器
+Hacking it on 	进行入侵攻击 
+Hacking this structure generally lets ALL of your command stations, battlestations, and citadels build a new 	攻击这一结构通常可以让你的所有指挥站、战斗站和要塞建造新的 
+Halted The Sim	暂停模拟
+Hardest AI	最强大的AI
+Has no resources to transfer	没有可转移的资源
+Heads	头部
+Healing	治疗
+Held	已暂停
+Hire 	雇佣 
+Hit visuals test rig spawning on 	正在生成命中特效测试装置，所在星球：
+Hjarnum	赫亚努姆
+Huh!  No eligible outguard groups to contact on 	在 
+Huh!  No eligible targets on 	没有符合条件的目标，所在星球：
+Human Home Ark	人类家园方舟
+Human hack failed to destroy anything on 	人类的入侵未能摧毁任何目标，地点：
+Human hack failed to reprogram anything on 	人类的入侵未能重新编程任何目标，地点：
+I am a going to create a new wormhole from 	我将开辟新虫洞，连接
+Identifies some roles your ships fall into	根据战斗表现判断舰种在战场上的作用。
+If a mummy would be created for 	为
+If a skeleton would be created for 	为
+If a wight would be created for 	为
+If you make contact with this outguard faction, the AI Progress will go up by 	与这个外卫派系建立联系会使 AIP 增加 
+If you need more energy than those provide, you can build 	如果供能仍然不足，可以建造
+Imperial Spire Fleet	帝国尖塔舰队
+In order to increase your defensive strength it's important to hack nearby 	要加强防御，可以入侵附近的
+In order to increase your offensive strength it's important to capture nearby 	要增强进攻实力，可以夺取附近的
+In particular, 	特别是， 
+Increase Resource Production of 	增加以下资源的产量： 
+Increases damage against 	对
+Increases damage against UNKNOWN FACTION. Is bug\n	对未知派系的伤害增加。这是个错误。\n
+Insufficient Lapis (need 	青金石不足（需要 
+Invalid Start Planet For 	以下阵营的起始星球无效：
+Invalid faction	无效派系
+Invalid zenith miners per unit data	此单位的天顶矿工数据无效。
+Invasion	入侵
+Inventory (resources are used to build things for the epistyle)	库存系统（资源用于建造各种物品）
+Invincible Ohmu Beam Swarm fleet spawning for player 	正在生成无敌的 Ohmu 光束蜂群舰队，所属玩家：
+Invincible Ohmu Beam Test fleet spawning for player 	无敌的 Ohmu 光束测试舰队为玩家生成 
+Invincible Ohmu Chain Lightning fleet spawning for player 	正在生成无敌 Ohmu 连锁闪电舰队，所属玩家：
+Invincible Ohmu fleet spawning for player 	正在生成无敌 Ohmu 舰队，所属玩家：
+Ironman	铁人模式
+It is grown from 	它源自于 
+Its Lamassu returns in 	距拉玛苏返回还有 
+Izumite	伊祖矿
+Journal test for : 	相关日志测试： 
+Kalu	卡卢
+Kill str	击毁战力
+Killed '{0}' selected entities	已杀死'{0}'个选定实体
+Killed ours	击毁我方单位数
+Kills	杀戮
+Last Damage	最后伤害输出
+Last Nexus site search: 	最后的枢纽站点搜索： 
+Left alone, Veins strengthen the AI and spawn enemies. Destroying them yields 	放任矿脉发展会增强 AI，还会生成敌军。摧毁矿脉可以获得
+Lifesteal	吸血
+Lifestyle Choice: Explore Entire Map.	生活方式选择：探索整个地图。
+Lifestyle Choice: Watch Entire Map.	生活方式选择：查看整个地图。
+Line	舰种
+Listed %	已列出%
+Locked: 	锁定： 
+Long-range planning frozen for every faction. Ships keep their current orders; cmd:freezelrp,0 undoes it.	所有阵营的远程计划都暂停了。船只将继续执行当前的命令；命令：freezelrp。0 撤销操作。
+Long-range planning unfrozen for every faction.	每个阵营的长程规划都已解冻。
+Losses	损失
+Malware	恶意程序
+Malware Nexus	恶意程序枢纽
+Malware defenders grant extra when destroyed.\n	被摧毁的恶意程序防御者会提供额外的支援。\n
+Map	地图
+Mark Up	加价
+Matchups	对战情况
+Metabol.	代谢
+Mgrnts: {0}	移民数：{0}
+Migrants	移民
+Missing Start Planet For 	以下阵营缺少起始星球：
+Mods Used	使用模组
+Module Points:  [<color=#	模块点数：[<color=#
+Moving up to 	逐渐提升至 
+Multi-Phasic Conduit	多相位导管
+Name > Strength > Type	名称 > 强度 > 类型
+Name > Type > Strength	名称 > 类型 > 强度
+Nanocaust Hive</color> has been hacked on 	纳米灾变巢穴</color> 已入侵 
+Neutral	中立
+Never can be done!	永远无法做到！
+Next: 	下一步： 
+No Elderlings at all	根本没有长老
+No Faction BaseInfo	未找到派系基础信息
+No InstancedRenderer on this ship	这艘船上没有实例化渲染器
+No Malware-for-Apkallu faction in this game.	本游戏中没有适用于阿普卡卢阵营的恶意程序。
+No blueprints!	没有蓝图！
+No buildable ships	没有可建造的飞船
+No builders	没有建造者
+No ground at screen centre; tilt the camera down.	屏幕中央没有地面；请向下倾斜摄像头。
+No lock.	没有锁定
+No more 	没有更多了 
+No more ship designs available	不再有可用的船型可供选择
+No motion set up.	没有设置移动方案
+No necropolis?	没有墓地吗？
+No phylactery?	找不到魂匣。
+No planet related to this ship?	没有与这艘船相关的行星吗？
+No planet viewed or selected!	没有查看或选择任何星球！
+No spire city found on 	未找到尖塔城市，所在星球：
+No type to be transformed into.	此单位没有可转化的形态。
+Not a faction becaon!	目标并非派系信标。
+Not an outguard becaon!	目标并非外卫信标。
+Not enough Cordomite	科多米特不足
+Not enough time to hack.	剩余时间不足以完成入侵。
+Now	现在
+Null DZResourceConversion, this is a bug.	Null DZResourceConversion，这是一个错误。
+Null Moon, this is a bug.	零月，这是一个漏洞
+Null NecromancerUpgrade, this is a bug.	零级死灵法师升级，这是一个错误。
+Null PlayerAccount at index 	索引处无玩家账户 
+Null flagship, this is a bug.	零旗舰，这是一个错误。
+Null planet!	无主星球！
+Null target	无效目标
+Null typeData	无效类型数据
+Null typeData, this is a bug.	零类型数据，这也是一个错误。
+Num Builders: 	建造者数量： 
+Num Planets Eaten: 	被吞噬的星球数量： 
+Number of probes spawned: 	生成的探测器数量： 
+Octiron	奥克提隆
+Officer fleet/hackers	军官舰队/入侵
+Old-save handicap	旧存档的劣势
+Old-save handicap: 	旧有保存的劣势 
+Om nom nom	只想要
+Only a Human Empire can hack the Reliquary.	只有人类帝国才能破解圣物箱。
+Only combat fleets can hack an ARS	只有战斗舰队才能入侵高级研究站。
+Orichalcum Asteroids	奥利哈钢小行星
+Orichalcum Planetoids	奥利哈钢星球
+Other Defensive Schematic Servers	其他防御性架构服务器
+Output Resources	输出资源
+Overkill	过度使用
+Overview	概述
+Own	自己的
+Pause the game by pressing 	按此暂停游戏 
+Per ship	每艘船
+Per strength	每单位强度
+Performed hack of type: <color=#a1ff22>	执行了入侵攻击 <color=#a1ff22>
+Permanent Bonus Income	永久性的额外收入
+Pick the role of your next new Epistyle	为下一座建造中枢选择用途
+Pilgrims:	朝圣者：
+Pioneers	先锋
+Planet is owned by a hostile faction 	这颗星球属于一个敌对派系。 
+Poised to strike 	准备攻击 
+Praetorian	禁卫军
+Priority Level	优先级等级
+Production	生产
+Put 	放置 
+Raw	原始
+Reaching 	达到
+Rebuilding Remains	重建残骸
+Received from other empires	来自其他帝国的接收
+Reduced	减少
+Refusing to flood into 	部队不进入 
+Refusing to flood through 	部队不经过 
+Released Forced Path A Hang	强制路径已释放。
+Released Forced SimExecution Hang	释放了强制执行程序。
+Reload Cycle	重新装载周期
+Removed if you complete: 	完成以下任务后移除： 
+Renaming campaign to '	将战役名称更改为“
+Repairing Engines	修复引擎
+Repairing Hulls	修复舰体
+Repairing Shields	修复护盾
+Required for: 	是必需的： 
+Requires a Zenith Stronghold	需要一个天顶据点。
+Requires: 	需要： 
+Rescue the Apkallu by hacking the 	通过入侵手段拯救阿普卡卢 
+Resonator	共振器
+Resources	资源
+Returns	返还
+Revived	复活
+Revives	使复活
+Right now the expected AIP change at the next hour will be 	预计下个整点的 AIP 变化量为 
+Right now, that would disrupt 	当前可干扰 
+Roles	战场定位
+Scenario	场景
+Score	得分
+Score terms	评分标准
+Scourge State	天灾状态
+Search in mods...	搜索模组……
+Seed	种子
+Seed 	种子 
+Set ship(s) waiting at planet.	已在星球上设置好船只等待
+Set up:	设置：
+Set up: move to bookmark {0} over {1}s (eases in and out).	设置：移动到书签位置 {0} 结束 {1}s（进出自如）。
+Share	份额
+Shield %	护盾%
+Ship Line	船只航线
+Ships: 	飞船： 
+Skrith	斯克里斯矿
+Slows enemies entering DZ planets by 	敌军进入暗天顶的星球时会减速，减速幅度为 
+Spawn Corrupted AI Ship	生成了被污染的AI飞船
+Spawn New Vein	生成新的脉络
+Spawn Powerful Corrupted AI Ship	生成了强大的堕落AI飞船。
+Spawn Summoner	召唤者生成
+Spawn Turret	生成炮塔
+Spawners	生成器
+Spending 	投入
+Sphere\n	球体\n
+Spire city populated for player 	尖塔城市为玩家所占据 
+Spire city spawned for player 	已生成尖塔城市，所属玩家：
+Stacking diagnostic for 	对设备进行诊断 
+State of Matter	物质态
+Still needs one of: 	仍然需要以下之一： 
+Still needs: 	还需要： 
+Stolen	被偷走
+Stopped waiting for 	停止等待 
+Stopping the machine menace remains our primary objective, but we are also at war with the 	对抗机械势力仍是我们的首要目标。目前与我们交战的还有
+Str	力量
+Strength > Name > Type	强度 > 名称 > 类型
+Strength > Type > Name	强度 > 类型 > 名称
+Strength of ships alive now, and losses during the battle	当前存活舰船的总战力，以及本场战斗损失的战力。
+Strike fleet/hackers	打击舰队/入侵
+Structure is owned by an enemy 	该建筑属于敌人所有 
+Suicidal 	自杀行为 
+Sum the results for each ship line over your last 	按舰种汇总最近 
+Support fleet/hackers	支援舰队/入侵
+TOTAL PASS took only ms: 	总通过时间仅需毫秒： 
+Temen:	威胁：
+Terminii	终结者
+Terminii: 	截止日期： 
+Thaumite	奇术矿
+The AI Reserves will open a new wormhole to bring more reinforcements in 	AI 预备队将打开新的虫洞调集援军，距离开启还有 
+The AI and 	AI和 
+The AI can now save its Wave Budget	AI 会在这段时间积攒进攻预算
+The AI can only send 	AI只能发送 
+The AI is drilling for Orichalcum on 	AI正在开采奥利哈钢： 
+The AI is launching a counterattack in response to your hack on 	AI 正在反击，以回应你的入侵，入侵目标：
+The AI will recognize the Malware and fight back in 	AI 即将识破恶意程序并发起反击，剩余时间：
+The Apostate leads their Armada. 	叛徒率领着他们的大舰队 
+The Armada has access to a powerful 	大舰队可以动用威力强大的
+The Convergence completes in 	距离融合完成还有 
+The Dyson Sphere will come fully online in 	距戴森球全面启动还有 
+The Lamassu on 	位于
+The Malware are forcing open a path from the Apsu.	恶意程序正在从阿普苏处开辟一条通道。
+The Nebular Disruptor has broken open the Nebular Splice, permanently connecting our galaxy to the 	星云干扰器已打开星云连接。我们的星系从此与
+The Nebular Disruptor is breaking the Malware's influence over the AI, and the 	星云干扰器正在削弱恶意程序对 AI 的控制，
+The Phylactery hack was against 	本次入侵的目标是
+The Risk Analyzer on 	风险分析仪所在星球：
+The Scourge can be a powerful enemy.  Early on, you can reduce their strength by destroying the infrastructure they use to build and upgrade their ships. Later on, especially if they are on a high intensity or there are high-level AIs around, you may instead need to blockade part of the galaxy from them, and periodically cull their warriors before they evolve... and before it is too late.	天灾可以是一个强大的敌人。在早期阶段，你可以通过摧毁他们用于建造和升级舰船的基础设施来降低他们的强度。在后期，尤其是当他们处于高强度区域或周围有高级AI时，你可能需要封锁部分星系，以阻止他们的发展……并在他们发展之前就消灭他们的战士，以免为时已晚。
+The Terminus is bootstrapping the DZ economy by building 	终端正在建造以下设施，以启动黑暗天顶的经济：
+The Zenith Trader	天顶商人
+The best way to generate more 	要提高
+The counterattack is going to arrive in 	反击部队将在 
+The reapers will launch a Lunar Invasion in 	距收割者发动月球入侵还有 
+The remaining 	剩余数量 
+The summoning will be finished in 	距召唤完成还有 
+There are no 	与你的星球相邻的星球上没有 AI 
+There are no battlestations/citadels on this planet, and one of those is required for this hack	这次入侵需要战斗空间站或要塞，本星球两者都没有。
+There are no human empires present in this game	本局没有人类帝国。
+There are no units that can hack on this planet	本星球上没有能执行入侵的单位。
+There are too many enemies here	这里的敌人太多了。
+There is a Multi-Phasic Conduit on 	有一个多阶段导管在 
+This Epistyle will stop production until you resume it	暂停这座横梁的生产，直到你手动恢复。
+This Fissure is gone.	这个裂隙已经消失。
+This Group	这支外卫
+This Hive has been built around a 	这个蜂巢是围绕一个 
+This Jormugandr is dormant\n	这个约尔曼冈德处于休眠状态\n
+This Lure will attract a new swarm of locusts in 	距此诱饵引来下一群蝗虫还有 
+This Migrant has returned to your galaxy yet again, and is safe in your territory after its journey from 	这名移民又一次回到了你的星系。它已安全抵达你的领地，本次旅程的起点是
+This Nexus has no Protocol.	该枢纽没有协议
+This Nexus is gone.	这个枢纽已经消失了。
+This Ravager will produce a new wave of troops in 	距劫掠者派出下一波部队还有 
+This beachheader will be able to build a new turret in 	距滩头阵地可再次建造炮塔还有 
+This breach can only be claimed once	这种突破只能被占领一次。
+This breach is repeatable	这一破坏是可以重复的
+This command spawns where the camera looks; switch to the planet view first.	此命令会在摄像机所视位置生成敌人；请先切换到星球视图。
+This elderling will be able to lay an egg in 	距长老可以产卵还有 
+This epistyle doesn't build combat ships	这个装置无法建造战斗舰艇。
+This epistyle doesn't need any of your resources	这个设备不需要您的任何资源。
+This fleet's 	本舰队的 
+This hack grants ship lines from the appropriate structures	入侵相应设施可解锁新的舰种。
+This hack grants tech from the appropriate structures	只有入侵相应的设施才能获得科技。
+This hack only works against neutral planets	只能对中立星球执行这项入侵。
+This is an 	这是 
+This is not an Apkallu structure	这不是阿普卡卢的结构。
+This map type was added by	地图类型提供者：
+This moon is still hostile to you (	这颗月球仍然对你具有敌意(
+This nexus is outside your vision	该节点在你的视野之外。
+This planet has a Hjarn	这个星球上有一个赫扬恩装置
+This planet is already Explored	这个星球已经探索过了。
+This planet is already Fimbulwintered	该星球已经进入了初冬时期。
+This planet is already permanently Watched	该星球已经被永久监视。
+This planet is null	这个星球已经无效
+This planet will succumb to the Fimbulwinter in 	这颗星球将在 Fimbulwinter 中屈服 
+This row stands for 	此项代表 
+This should not happen	这种情况不应该发生
+This structure can't be moved	这个结构无法移动。
+This structure is able to build new fortifications in 	距此建筑可再次修筑工事还有 
+This structure will create a new wormhole from 	此建筑将开辟新虫洞，连接
+This unit is en route to build 	这个单位正在前往建造地点 
+This will search up to 	在最多 
+Threat	威胁
+Tier Level: 	等级： 
+Time Interval: 	时间间隔： 
+Time for next Zenith Miner probe: 	是时候发射下一个天顶矿工探测器了： 
+Time for next effect: 	下一个效果的时间： 
+Time till next assault wave: 	到下一次进攻波次的时间： 
+Times Loaded	加载时间
+To fully conclude the current war we need to destroy their 	要彻底结束这场战争，我们必须摧毁对方的
+To get more science, you can capture planets or hack AI planets. Holding some science in reserve (but not too much) can work, but you can also invest everything and pay Hacking Points to respec your fleet later.	为了获得更多的科研点数，你可以捕获星球或入侵AI星球。保留一些科研点数是有用的（但不要保留太多），但你也可以投入所有科研点数，然后支付入侵点数来重新分配你的舰队。
+Too many module unlocks	模块解锁数量过多
+Total	合计
+Transformed {0} AI Overlord(s) to Phase 2.	已变形 {0} AI霸主阶段中丢失 2.
+Travels	前往
+Triggered wormhole invasion.	触发了虫洞入侵
+Turret Schematic Servers	炮塔示意图服务器
+Turret tech	炮塔科技
+Type > Name > Strength	类型 > 名称 > 强度
+Type > Strength > Name	类型 > 强度 > 名称
+UNHANDLED_REASON '	未处理的原因'
+Unhandled:{0}	未处理：{0}
+Unit	单位
+Units	单位
+Unknown Breach	未知突破
+Unknown orichalcum?	未知的奥利哈钢？
+Unknown, 	未知， 
+Unlocks an extra Epistyle per planet	每个星球可解锁一个额外的Epistyle：
+Unlocks an extra Terminus per planet	每个星球可解锁一个额外的Terminus。
+Unlocks an extra Utility structure per planet	每个星球可以解锁一个额外的实用结构。
+Unset	未设定
+Upgrade all (	升级全部
+Upgrade this 	升级此物 
+Vein is too low mark level to withstand your hacking energy 	该静脉的等级过低，无法承受你的入侵能量。 
+Vein is too low mark level to withstand your hacking energy; it must be at 3 or higher 	静脉值太低，无法承受你的黑客能量；必须将其值提升到一定程度。 3 或更高 
+View keybindings categorized as 	按类别查看按键绑定 
+Voice Lady: Playing a random voice sound.	语音女士：播放随机的声音。
+Vs Others	与其他事物的对比
+Vs ships	与舰船对抗
+WARNING TOTAL PASS took ms: 	警告：总通过时间已达到毫秒数： 
+WARNING: 	警告： 
+Waiting for an escort job near 	正在附近等待护航任务：
+Waiting for an upgrade	正在等待升级
+Warden: {0}/{1} str, building +{2} str/30sec\n	守望者：当前战力 {0}，上限 {1}，每 30 秒新增 {2}\n
+Warped {0} selected squads to {1}!	扭曲的 {0} 选定的小队前往 {1}!
+Warriors	战士们
+Waves: ~{0} str /{1} sec\n	进攻波次：约每 {1} 秒集结 {0} 战力\n
+We dealt	我们已处理
+We have already hacked as many times as we can (	此目标的入侵次数已达上限（上限 
+We must find the Apostate and bring an end to it.	我们必须找到那个叛徒，并结束他的行为。
+We're detecting energy signatures of 	我们检测到能量信号 
+We... sense your presence. Please, keep the beacon active so we can make our escape.	我们……感知到了你的存在。请保持信标处于激活状态，这样我们就能进行逃脱了。
+Whenever you build a Spire City, some Spire Debris is generated nearby in the galaxy. Obtaining it can grant you some resources. If you don't get it in time, another faction will claim the Debris and become stronger.	每当你建造一座尖塔城市时，银河系附近会生成一些尖塔碎片。获取这些碎片可以为你提供一些资源。如果你未能及时获取这些碎片，其他势力就会占领这些碎片，从而变得更加强大。
+Will build 	正在建造 
+Will hatch in 	将在 
+Wings	翅膀
+With 	与 
+You can Auto-build engineers on all planets or Auto-FRD engineers on all planets via the 	要在所有星球自动建造工程师，或让工程师自动进入追击模式，请打开「
+You can also invest into a planet or fleet directly to increase its 	你也可以直接投资星球或舰队，提升其
+You can claim a Temen on 	你可以宣称拥有泰门 
+You can speed up or slow down time by pressing 	你可以通过按下按钮来加速或减速时间 
+You cannot build an Epistyle on a planet without paying the AIP for it. If the planet is neutral, Fimbulwintering the planet will pay the AIP cost	在星球上建造建造中枢需要付出 AIP 代价。如果星球属于中立方，对其施加芬布尔寒冬即可支付这笔代价。
+You cannot build an epistyle on a hostile planet	无法在敌对星球上建造建造中枢。
+You cannot hack your allies	无法入侵盟友。
+You don't have enough Cordomite.	你的科多米特不够。
+You have already extracted all the science	你已经提取了所有的科研点数。
+You must have Explored a neighboring planet before you can Explore this one	必须先探索至少一颗相邻星球，才能探索这里。
+You must have Explored this planet before you can watch it	必须先探索这颗星球，才能监视它。
+You must have built an important structure that can be upgraded by a forge.	你必须建造了一个重要的结构，该结构可以通过锻造进行升级。
+You must have no more than 	你最多只能拥有 
+You must own this structure	你必须拥有这座建筑。
+You need another finished, non-crippled Esangil, Birtu or Duru on another planet to swap with	你需要在另一个星球上找到一艘完整的、未受损的埃桑吉尔、伯图或杜鲁船只来进行交换。
+You've found a 	你找到了 
+Your 	你的
+Your Esangil arrives in 	距埃桑吉尔抵达还有 
+Your Lamassu can be upgraded. You can build structures at its Ziggurat on 	你的拉玛苏可以升级。在它的阶梯神塔中建造相应设施即可，神塔所在星球：
+Zenith Matter Converters	天顶物质转换器
+Zenith Power Generators	天顶发电机
+Zenith Trader</color> is willing to trade on 	天顶商人</color>愿意交易，地点：
+Zeus Almighty's Cruiser fleet spawning for player 	正在生成全能宙斯的巡洋舰队，所属玩家：
+Zeus Almighty's Destroyer fleet spawning for player 	全能的宙斯驱逐舰舰队为玩家生成 
+Ziggurat part	阶梯神塔部分
+[IDLE: no upgrade ready; click to choose]	[IDLE：无升级准备；点击选择]
+[null flow]	[无流量]
+[null planet]	[无星球]
+\n<pos=40>LODDistancesFromVis.Length != LODMeshesFromVis.Length!	\n<pos=40>细节层级的切换距离与模型数量不一致！
+\n<size=80%><color=#996f4c>Hold </color><color=#d18444>	\n<size=80%><color=#996f4c>按住 </color><color=#d18444>
+\nActive breaches: 	\n活跃突破： 
+\nAdversaries: 	\n对手： 
+\nAdversary mark: 	\n敌方标记： 
+\nBetrayal countdown ends 	\n背叛倒计时结束 
+\nCompleted breaches (distinct): 	\n已完成的不同破坏行为： 
+\nConvergence: next 	\n汇合：下一个 
+\nConvergences so far: 	\n目前的汇聚情况： 
+\nCountdown ends at: 	\n倒计时结束时间： 
+\nDaemon metal per second per builder: 	\n每个建造者每秒可获取魔灵金属： 
+\nDebug estimate log: 	\n调试估计日志： 
+\nDifficulty intensity: 	\n难度强度： 
+\nEscalation tier 	\n升级等级 
+\nFissures: 	\n裂隙： 
+\nGuard posts 	\n守卫哨站 
+\nLast protocol decision: 	\n最后的协议决策： 
+\nLive generators: 	\n活体生成器： 
+\nMalware intensity 	\n恶意程序强度 
+\nNext protocol choice: 	\n下一个协议选择： 
+\nNext protocol: 	\n下一协议： 
+\nNexus breaches: raw counter 	\n枢纽突破：原始反击 
+\nNexuses: 	\n枢纽： 
+\nPerf for 	\n完美状态 
+\nPicks skipped for no Adversary: 	\n由于没有敌人而跳过选择： 
+\nProgress multiplier 	\n进度倍率：
+\nProtocol: 	\n协议： 
+\nSearches with no site: 	\n无地点搜索 
+\nSplices: 	\n拼接点： 
+\nTakes difficulty from Apkallu: 	\n从阿普卡卢那里获取难度： 
+\nTier two daemon/host/wave odds: 	\n二级魔灵/宿主/进攻波次的胜率： 
+\n\nAffiliations:	\n\n隶属关系：
+\n\nBehavioral Data:	\n\n行为数据：
+\n\nChoose a planet by clicking on it in the galaxy map, then click the "Use planet" button	\n\n在星系地图中选择一个行星，然后点击“使用行星”按钮。
+\n\nDrawing Bag Dump:	\n\n绘制弹药袋
+\n\nDrawing Bag Settings:	\n\n绘图包设置：
+\n\nLocational Info:	\n\n位置信息：
+\n\nSpawn Parameters:	\n\n生成参数：
+\n\tAngle: 	\n\t角度： 
+\n\tBehavior: 	\n\t行为: 
+\n\tCan Get Into Debt: 	\n\t可能陷入债务的情况： 
+\n\tCumulative Weight: 	\n\t累积重量： 
+\n\tCurrent Spawn: 	\n\t当前生成情况： 
+\n\tFactor: 	\n\t因素： 
+\n\tMax Tier: 	\n\t最高等级： 
+\n\tMin Tier: 	\n\t最低等级： 
+\n\tSpawn Center: 	\n\t生成中心： 
+\n\tSpawn Radius around Center: 	\n\t中心周围的生成半径： 
+\n\tSpawn with drones fleets full: 	\n\t无人机舰队已满，无法生成新单位： 
+\n\tSpawning Mark: 	\n\t生成标记： 
+\n\tState Of Matter: 	\n\t物质状态： 
+\tDefenders:	\t防守部队：
+\tLRP: 	\t长期规划：
+a % of the column's total over every enemy type.	占该列所有敌军类型合计值的比例（%）。
+acid	酸蚀
+adjacent to a Warp Gate	靠近亚空间之门
+allies	盟友
+already paid	已支付
+alternative victory route	另一种胜利途径
+amazing capturable	令人惊叹的捕获效果
+amounts as recorded	记录的数量
+an 	一个 
+an enemy superweapon	一个需要中和或绕过的敌方超级武器
+ancestor	祖先
+and will return to its Telium when it has collected at least 	，达到以下采集量后将返回特利姆：
+answering a call, heading to 	已响应呼叫，正前往
+are currently {0} planets	{0} 颗星球
+are currently {0} unsecure planets	{0} 颗尚未确保安全的星球
+aura	气场
+avoided	避免
+blue	蓝色
+bonus	增益
+bonus damage	额外伤害
+breach	突破
+buildtest takes a fraction built from 0 to 1, such as buildtest 0.2.	buildtest 的参数是建造进度，取值为 0 到 1。例如，buildtest 0.2 表示已建造 20%。
+buildtest works on the selected ships that cost metal; select some first.	buildtest仅适用于需要金属的材料；请先选择一些材料。
+command.RelatedPoints == null in GameCommand_PlaceSelfBuildingUnit	在 GameCommand_PlaceSelfBuildingUnit 中，command.RelatedPoints == null。
+command.RelatedPoints.Count < 1 in GameCommand_PlaceSelfBuildingUnit	GameCommand_PlaceSelfBuildingUnit 缺少位置参数，RelatedPoints.Count 小于 1。
+companiontest works on the selected ships; select some first.	同伴测试在选定的舰船上生效；先选择一些舰船进行测试。
+converted hull and shields	舰体和护盾已转换
+current best target = 	当前最佳目标 = 
+damage avoided	避免的伤害
+damage dealt	造成的伤害
+damage dealt to us by enemy types	敌人类型对我们造成的伤害
+damage drawn	吸收的伤害
+damage enabled	协助造成的伤害
+damage enabled for other fleets	其他舰队可以造成伤害。
+damage from allies	来自盟友的伤害
+damage prevented for other fleets	对其他舰队进行了伤害阻止。
+damage reduced	伤害降低
+damage taken	伤害
+damage taken plus prevented	受到的伤害加上预防的伤害
+damage we dealt to enemy types	我们对敌方类型造成的伤害
+debuff-seconds	减益效果持续时间
+destroying AI command stations	摧毁AI指挥站
+disabled	受控
+dmg	伤害
+dmg/str	单位战力伤害
+done	完成
+economy overview	经济概况
+enabled	已启用
+faction wave	派系进攻波次
+firing	开火
+flagship	旗舰
+flagship form	旗舰形态
+frd	敌人
+generates Science	生成科研点数
+green	绿色
+has as a final destination the Depot on 	的终点是星际列车车库，所在星球：
+heal	治疗
+healing	治疗
+hold fire	停火
+hostile	敌对
+idle	空闲
+in this tutorial.	在此教程中。
+influence where waves will strike	影响进攻波次的打击位置
+invalid unit type	单位类型无效。
+is currently 1 planet	1 颗星球
+is currently 1 unsecure planet	1 颗尚未确保安全的星球
+is not able to send Waves against you	无法对你发动波次攻击
+it.	它。
+its breaches	它的突破点
+its upgrades	它的升级
+kill strength	击毁战力
+knockback	击退
+leader	领导者
+leaders	领导者
+lifesteal	吸血
+look {0},{1} zoom {2} rotation {3} inclination {4}	看 {0},{1} 放大 {2} 旋转 {3} 倾向 {4}
+losses	损失
+matter converters	物质转换器
+metal lost	金属损失
+metal metabolized	金属已代谢
+military	军事
+minimum required strength for reconquest wave: 	重新征服进攻波次所需的最低强度为： 
+mobile combat fleets	机动战斗舰队
+moving	移动中，
+no Fracture bonus	无断裂奖励
+no protocol	无协议
+none yet	尚未有结果
+not loaded	未加载
+not moving	不动。
+not set	未设置
+not used by Roles	战场定位页不使用此项
+null	无
+null relatedEntityData	关联的实体数据为空
+nullmark	空标记
+nulltype	无类型
+one of the Conduits	其中一名传导者
+orange	橙色
+other defensive line	其他防御线
+paralysis	瘫痪
+per 1 str present, battle average	每 1 当前存在的船只数量，战斗平均数量
+per ship present, battle average	每艘船当前存在的船只数量，战斗平均数量
+phase	相位转换
+phasetest works on the selected ships; select some first.	状态测试适用于选定的飞船；请先选择一些飞船。
+pink	粉色
+pinned	被压制
+pinning a target with crowd control	限制目标行动
+present	参战
+rejecting target 	拒绝目标 
+relatedEntityData not a ship	相关实体数据并非与船只相关的信息。
+revives given	重生
+right now.	当前。
+s ago)	过去
+s ago; fleeing\n	 秒前被击败，正在撤离。\n
+s on this planet, 	在这个星球上， 
+s since unit was checked by host.</color>	自该单位被主机检查以来，已进行数次行动</color>
+scorchtest takes a hull fraction from 0 to 1, such as scorchtest 0.2.	烧蚀测试所需的材料只有舰体的一部分。 0 至 1例如燃烧测试 0.2.
+scrap unneeded ships	报废不再需要的舰船
+shield bypass	穿透护盾
+ships lost	船只丢失
+ships lost to enemy types	被敌方类型击毁的船只
+ships revived	船只已重生
+spawning a cross planet wave	生成跨星球进攻波次
+spawning a direct wave	生成一次进攻波次。
+spawning a direct wave. 	生成一个直接的进攻波次。 
+spectator mode	观众模式
+stolen	被盗
+stolen ships	夺取敌舰
+supercharge	超级充能
+support	支援
+taken	承伤
+tank	坦克
+tanked	吸收伤害
+tanking	承受伤害
+tech tree upgrades	科技树升级
+the Conduit	传导者
+the amount as recorded.	记录的数量。
+the contents	内容
+the outguard it grants	所提供的外卫
+them.	它们。
+there is one 	有一个 
+these choices	这些选择
+this	此
+this Protocol and its breaches	该协议及其违反行为
+this fleet	这支舰队
+this one	这个
+time	次
+times	次
+tractor	牵引器
+unknown command: '	未知指挥官：'
+very powerful if it has saved for a long time	下一波攻势就可能越强
+vs listed	相对面板值
+waiting for an escort job near 	正在附近等待护航任务：
+x As Many Strikecraft	 倍
+x</color> normal	x</color> 正常状态
+x<pos=350><color=#c79462>Do NOT set LOD values in xml from this planet!</color>	x<pos=350><color=#c79462>请不要通过XML文件来设置LOD值！</color>
+yellow	黄色
+{0} Ancient Ziggurat(s) will re-pick their territory on the next planning pass.	{0} 古老的阶梯神塔将在下一次规划中重新选择他们的领地。
+{0} is not strong enough to steal from. It has {1} points out of a required {2} points. It gains points by claiming the most resources during Splintering Spire events, or by you hacking them to increase their budget, strength, or range.	{0} 这次攻击波次不够强大，无法窃取任何东西。 {1} 所需点数 {2} 通过在此次战斗中占领最多的资源来获得积分，或者通过黑客手段增加敌舰的预算、强度或射程来获得积分。
